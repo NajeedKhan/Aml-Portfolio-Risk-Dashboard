@@ -1,0 +1,5 @@
+location_type,currency_type,avg_flagged_amount,avg_normal_amount,total_txs,flagged_txs,laundering_rate_pct
+Cross-Border,Same-Currency,14847.27,11431.19,4178,39,0.93
+Domestic,Currency-Mismatch,29057.06,9163.89,155692,651,0.42
+Cross-Border,Currency-Mismatch,19031.77,10107.78,930170,3006,0.32
+Domestic,Same-Currency,52455.45,8568.61,8414812,6177,0.07

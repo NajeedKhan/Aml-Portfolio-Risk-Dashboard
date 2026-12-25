@@ -1,0 +1,80 @@
+Payment_type,Payment_currency,total_txs,flagged_txs,flagged_amount,laundering_rate_pct
+"Debit card","UK pounds",1992855,1034,111666889.27,0.05
+Cheque,"UK pounds",1992142,1006,78210411.51,0.05
+ACH,"UK pounds",1989587,1073,71200753.32,0.05
+"Credit card","UK pounds",1993501,1065,60261982.78,0.05
+Cross-border,"UK pounds",607779,1918,35760332.41,0.32
+Cross-border,"Swiss franc",20954,60,11054174.42,0.29
+"Debit card","Moroccan dirham",1567,7,8557316.97,0.45
+"Cash Deposit","UK pounds",222952,1400,6874697.78,0.63
+Cross-border,Euro,110112,230,3993419.63,0.21
+ACH,"Mexican Peso",1614,9,3089513.18,0.56
+Cross-border,"Moroccan dirham",18935,60,2893568.55,0.32
+Cross-border,Dirham,20621,49,610412.51,0.24
+Cross-border,"Turkish lira",21429,35,514224.60,0.16
+Cross-border,"US dollar",19536,41,499064.82,0.21
+Cross-border,"Mexican Peso",18217,48,492662.43,0.26
+Cross-border,Yen,18966,42,460854.45,0.22
+Cross-border,"Indian rupee",18053,42,418716.73,0.23
+Cross-border,"Albanian lek",18153,37,408764.89,0.20
+Cross-border,"Pakistani rupee",20689,39,407093.08,0.19
+"Cash Withdrawal","UK pounds",300477,1334,205867.65,0.44
+Cross-border,Naira,20487,27,195181.95,0.13
+"Debit card",Dirham,1620,8,117721.91,0.49
+"Debit card",Euro,1750,9,110050.19,0.51
+ACH,Dirham,1573,10,109080.08,0.64
+"Credit card",Yen,1626,8,106628.87,0.49
+"Credit card",Euro,1755,7,102799.73,0.40
+"Debit card",Yen,1604,8,102637.25,0.50
+Cheque,Dirham,1628,16,102627.82,0.98
+"Credit card","Moroccan dirham",1582,9,100271.91,0.57
+Cheque,"Albanian lek",1617,3,99334.36,0.19
+"Debit card","Pakistani rupee",1556,9,94304.17,0.58
+Cheque,"Turkish lira",1551,11,87966.44,0.71
+"Credit card","Turkish lira",1614,7,84373.02,0.43
+ACH,Euro,1662,7,78642.69,0.42
+Cheque,"Indian rupee",1610,7,73296.48,0.43
+"Debit card","Indian rupee",1603,7,72769.61,0.44
+ACH,"Turkish lira",1642,10,70727.14,0.61
+"Debit card","Turkish lira",1568,10,68720.39,0.64
+Cheque,Naira,1555,8,66408.32,0.51
+"Debit card","Albanian lek",1621,8,66147.84,0.49
+Cheque,Euro,1714,6,63066.75,0.35
+Cheque,"Moroccan dirham",1575,7,60824.09,0.44
+ACH,"Albanian lek",1609,10,60245.23,0.62
+ACH,Naira,1646,10,58378.18,0.61
+"Debit card","Swiss franc",1521,7,58296.85,0.46
+"Credit card",Naira,1622,7,55223.30,0.43
+Cheque,"US dollar",1593,4,50257.63,0.25
+"Debit card",Naira,1631,10,50043.18,0.61
+"Credit card","Indian rupee",1633,4,48899.71,0.24
+Cheque,"Pakistani rupee",1635,7,48683.42,0.43
+ACH,"Indian rupee",1566,8,48377.55,0.51
+ACH,"Moroccan dirham",1561,6,47381.15,0.38
+ACH,"Swiss franc",1603,4,45109.18,0.25
+Cheque,"Mexican Peso",1604,5,43844.16,0.31
+"Debit card","US dollar",1561,4,41176.45,0.26
+"Credit card","US dollar",1574,5,39715.08,0.32
+ACH,"US dollar",1583,5,39383.45,0.32
+"Credit card","Albanian lek",1588,5,38676.15,0.31
+"Credit card","Swiss franc",1598,6,36424.60,0.38
+Cheque,"Swiss franc",1624,4,34972.61,0.25
+"Credit card","Mexican Peso",1559,3,34286.78,0.19
+"Credit card",Dirham,1640,6,30468.74,0.37
+ACH,Yen,1625,4,28384.00,0.25
+"Cash Deposit","US dollar",214,1,27016.10,0.47
+"Credit card","Pakistani rupee",1617,4,25841.69,0.25
+ACH,"Pakistani rupee",1536,3,22429.35,0.20
+"Debit card","Mexican Peso",1646,3,21439.94,0.18
+Cheque,Yen,1571,3,21107.44,0.19
+"Cash Deposit","Swiss franc",192,1,15948.49,0.52
+"Cash Deposit","Moroccan dirham",175,1,14049.24,0.57
+"Cash Deposit","Albanian lek",190,1,12386.97,0.53
+"Cash Deposit",Euro,171,1,9286.75,0.58
+"Cash Deposit",Yen,170,0,0.00,0.00
+"Cash Deposit","Turkish lira",192,0,0.00,0.00
+"Cash Deposit","Pakistani rupee",163,0,0.00,0.00
+"Cash Deposit",Naira,202,0,0.00,0.00
+"Cash Deposit",Dirham,181,0,0.00,0.00
+"Cash Deposit","Indian rupee",192,0,0.00,0.00
+"Cash Deposit","Mexican Peso",212,0,0.00,0.00
