@@ -7,19 +7,19 @@ An end-to-end **Anti-Money Laundering (AML) transaction monitoring and triage da
 ## Dashboard Preview
 
 ### Page 1: Executive Triage
-![Page 1: Executive Triage](images/page1-executive-triage.png)
+![Page 1: Executive Triage](Images/page1-executive-triage.PNG)
 - **KPIs:** $400.72M Total Flagged Amount | $324.51M Tier 1 Exposure | 10K Flagged Txs | 10M Total Transactions | **80.98% Tier 1 Exposure Share**
 - **Key Insight:** *Over-Invoicing* accounts for just **54 flagged transactions** yet drives **$261.14M** in exposure—highlighting why count-based alert queues miss the biggest financial risk.
 
 ### Page 2: Rails, FX & Corridors
-![Page 2: Rails, FX & Corridors](images/page2-rails-fx-corridors.png)
+![Page 2: Rails, FX & Corridors](Images/page2-rails-fx-corridors.PNG)
 - **Key Insights:**
   - **Domestic | Same-Currency** shows the sharpest ticket-size anomaly (~$52K avg flagged vs. ~$8.5K avg normal).
   - **Cross-Border | Same-Currency** carries the highest laundering rate (**0.93%**).
   - **UK Pounds** dominates flagged exposure across payment rails, led by Debit Card ($111.7M), Cheque ($78.2M), and ACH ($71.2M).
 
 ### Page 3: Velocity & Top Senders
-![Page 3: Velocity & Top Senders](images/page3-velocity-top-senders.png)
+![Page 3: Velocity & Top Senders](Images/page3-velocity-top-senders.PNG)
 - **Key Insight:** Flagged transaction volume peaks sharply during specific hours (08:00, 11:00, 13:00, 17:00, and 23:00), paired with an actionable investigator shortlist of the top 10 highest-exposure sender accounts.
 
 ---
