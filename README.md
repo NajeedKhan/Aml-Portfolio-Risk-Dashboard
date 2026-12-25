@@ -39,5 +39,12 @@ An end-to-end **Anti-Money Laundering (AML) transaction monitoring and triage da
 
 ---
 
+## Dataset
+- **Source:** Synthetic AML (SAML-D) on Kaggle (~950 MB raw; excluded from GitHub due to file-size limits)
+- **Link:** (https://www.kaggle.com/datasets/berkanoztas/synthetic-transaction-monitoring-dataset-aml)
+- **Repo Data:** Lightweight summarized fact tables used by SQL and Power BI are included in `/data` (where under GitHub's 100 MB file limit).
+
+---
+
 ## Disclaimer
 > This project uses the **synthetic SAML-D dataset** (~9.5M simulated transactions, ~0.10% laundering rate) for portfolio and educational purposes only. It contains no real customer, banking, or KYC/EDD data.
